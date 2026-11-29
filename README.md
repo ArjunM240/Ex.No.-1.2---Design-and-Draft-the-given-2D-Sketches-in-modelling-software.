@@ -1,42 +1,193 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
- To sketch the given drawing with dimensions using fusion 360 tool.
+   To construct a precise 2D CAD/engineering 
+drawing of the symmetric mechanical flange profile 
+using standard drafting primitives (circles, tangent 
+lines, fillets, and arrayed features) according to the 
+specified dimensions.
  
 ## REQUIREMENTS
- 1. Autodesk fusion 360
- 2. Windows 10
- 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
- 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+ Software/Tools: 
+                        Computer-Aided Design (CAD) software 
+(e.g., AutoCAD, SolidWorks 2D Drafting, or DraftSight) 
+OR standard manual drafting tools (Drawing Board, 
+T-square, Set Squares, Compass, French Curves, 
+Scale, and Pencils). 
+Commands / Drafting Primitives Used: 
+          `LINE` (Centerlines, tangents, offsets) 
+          `CIRCLE` (Center-Radius) 
+          `OFFSET` / `PARALLEL LINE` 
+          `FILLET` (Tangent arcs) 
+          `TRIM` (Cleaning unwanted lines) 
+           `ARRAY` / `POLAR ARRAY` (Slot creation) 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+ Step 1: Set Up Reference Axes & Base Grid 
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Draw primary vertical and horizontal centerline axes 
+intersecting at the origin 
+(0, 0)
+. 
+50𝑚𝑚
+2. Offset the main vertical centerline to the left and right 
+by  
+to establish parallel centerlines at  
+and 
+�
+� =+ 50
+60𝑚𝑚
+. 
+�
+� =− 50
+3. Offset the main horizontal centerline up and down by 
+to establish horizontal lines at  
+�
+� =+ 60
+𝑦 =− 60
+. 
+4. Mark the 6 outer hole centers: 
+Top-left:  (− 50,60)
+Top-right:  (50, 60)
+Middle-left:  
+(− 70,0)
+(offset  
+20𝑚𝑚
+and 
+further left from 
+�
+� =− 50
+) 
+Middle-right:  
+�
+� =+ 50
+) 
+(70, 0)
+(offset  
+Bottom-left:  (− 50,− 60)
+Bottom-right:  (50, − 60)
+20𝑚𝑚
+Step 2: Draw Central Geometry 
+1. From center origin 
+(0, 0)
+: 
+further right from 
+* Draw the innermost circle with radius **
+𝑅16
+𝑅32
+**. 
+* Draw concentric reference circles with radii **
+**, and **
+𝑅21
+𝑅40
+**. 
+2. Construct the central web pattern: 
+* Draw vertical parallel offset lines at  
+�
+� =± 3
+**, **
+(total gap 
+width 
+6𝑚𝑚
+) through the center. 
+* Construct 6 radial slots/spokes within the annular 
+region between **
+𝑅21
+** and **
+𝑅32
+**.
+  <img width="532" height="440" alt="image" src="https://github.com/user-attachments/assets/8945d8ab-120a-4087-9d9c-34268fe106c9" />
+
+  Step 3: Construct Outer Circular Features 
+1. Hole Circles: 
+Draw circles of radius **
+𝑅15
+center points. 
+2. Outer Bosses: 
+* At top-left 
+(− 50,60)
+(− 50,− 60)
+, top-right 
+, and bottom-right 
+(50, 60)
+** at all 6 outer 
+, bottom-left 
+(50, − 60)
+, draw outer 
+arcs of radius **
+𝑅21
+* At middle-left  
+**. 
+(− 70,0)
+and middle-right 
+outer concentric circles of radius **
+𝑅20
+**. 
+(70, 0)
+, draw 
  
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
  
  
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+Step 4: Connect Tangent Lines & Fillets 
+ 
+1. Outer Straight Tangents: 
+                                Draw straight line segments tangent 
+to the outer arcs connecting: 
+ 
+ 
+* Top-left arc ( ) to middle-left arc ( ). 𝑅21 𝑅20
+ 
+ 
+* Bottom-left arc ( ) to middle-left arc ( ). 𝑅21 𝑅20
+ 
+ 
+* Top-right arc ( ) to middle-right arc ( ). 𝑅21 𝑅20
+ 
+ 
+* Bottom-right arc ( ) to middle-right arc ( ). 𝑅21 𝑅20
+ 
+ 
+ 
+ 
+2. Top & Bottom Inner Fillets: 
+                   Create internal tangent fillets of radius **𝑅20
+** connecting the top-left arc ( ) and top-right arc ( 𝑅21
+), resting smoothly against the central ** ** 𝑅21 𝑅40
+boundary. 
+ 
+�
+�20
+Create identical **
+bottom connecting the bottom-left arc (
+bottom-right arc (
+** internal fillets at the 
+) and 
+�
+�21
+𝑅21
+). 
+<img width="488" height="441" alt="image" src="https://github.com/user-attachments/assets/5e2c5cc6-0606-437b-8e9e-6bd52d06d48c" />
+
+Step 5: Final Cleanup & Dimensioning 
+1. Trim all overlapping construction geometry to leave a 
+clean outer boundary and inner features. 
+2. Apply centerlines, dimensions, hatch/shading, and 
+radius annotations matching the technical drawing. 
+
+<img width="325" height="326" alt="Screenshot 2026-11-29 141538" src="https://github.com/user-attachments/assets/421d9dbd-a8a0-46a5-8f90-2fa006a88ee8" />
+
+
 
  ## OUTPUT
- 
- 
+ <img width="562" height="422" alt="image" src="https://github.com/user-attachments/assets/df7f78b5-afbf-4f9d-80e5-ba980d1fa03f" />
+
+
+ <img width="528" height="372" alt="image" src="https://github.com/user-attachments/assets/91c25d7e-6c36-4bc0-9eaf-7c609dcc1ee4" />
+
+
+ RESULT: 
+Thus the given sketch is drawn and drafted 
+using fusion 360 tool
  ## RESULT
- Thus the given sketch is drawn and drafted using fusion 360 tool.
+Thus the given sketch is drawn and drafted 
+using fusion 360 tool
