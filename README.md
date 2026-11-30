@@ -1,5 +1,9 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
+## Name:Arjun M
+## Reg no.: 26017171
+## Date : 08/10/2026
+
 ## AIM
    To construct a precise 2D CAD/engineering 
 drawing of the symmetric mechanical flange profile 
